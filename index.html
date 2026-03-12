@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asha | Computer Faculty Portfolio</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #3498db;
+            --text: #333;
+            --light: #f4f7f6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--light);
+        }
+
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        nav {
+            background: #fff;
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            background: var(--accent);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            nav a { display: block; margin: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Asha</h1>
+    <p>Computer Faculty | Ferozepur, Punjab</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I am a dedicated Computer Faculty member based in Ferozepur. 
+            I am passionate about empowering students with technical knowledge and 
+            bridging the gap between theoretical concepts and practical application 
+            in the ever-evolving world of IT.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Expertise</h2>
+        <ul class="skills-list">
+            <li>Programming (C, C++, Java)</li>
+            <li>Web Development (HTML, CSS, JS)</li>
+            <li>MS Office Suite</li>
+            <li>Database Management</li>
+            <li>Computer Networking</li>
+            <li>Curriculum Development</li>
+        </ul>
+    </section>
+
+    <section id="experience">
+        <h2>Education & Experience</h2>
+        <div class="job">
+            <h3>Computer Science Educator</h3>
+            <p><em>Ferozepur, Punjab</em></p>
+            <ul>
+                <li>Delivering lectures on core computer science subjects.</li>
+                <li>Conducting practical laboratory sessions for students.</li>
+                <li>Mentoring students on academic projects and technical certifications.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Information</h2>
+        <p>Interested in collaborating or have questions about my curriculum?</p>
+        <p>📧 Email: asha.faculty@email.com</p>
+        <p>📍 Location: Ferozepur, Punjab, India</p>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2026 Asha. Professional Portfolio.</p>
+</footer>
+
+</body>
+</html>
